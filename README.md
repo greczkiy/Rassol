@@ -1,6 +1,11 @@
 # RASSOL
 
-**0.1.9-rc.4 · Windows x64 · Release candidate**
+**0.1.9-rc.4 · Windows x64 · Public pre-release**
+
+> [!WARNING]
+> **Test build.** You may encounter crashes, startup hangs or performance drops. Back up your saves and extract this build into a separate folder.
+
+[Download the Windows x64 test build](https://github.com/greczkiy/Rassol/releases/download/v0.1.9-rc.4/Rassol-0.1.9-rc.4-win64.zip) · [Release notes and checksums](https://github.com/greczkiy/Rassol/releases/tag/v0.1.9-rc.4)
 
 RASSOL is an unofficial Windows compatibility layer and launcher for GTA VI, based on [VODKA 0.7.3](https://github.com/skuza-oss/vodka/tree/v0.7.3) with [selected changes from 0.7.5](https://github.com/skuza-oss/vodka/compare/v0.7.3...v0.7.5). VODKA builds on LARP. The game and its data are required separately. RASSOL is independent of Rockstar Games and Take-Two.
 
@@ -24,6 +29,7 @@ Extract the entire Windows ZIP into a new writable directory. Open **Rassol.exe*
 
 ## Known limitations
 
+- One Series X startup stopped responding before the scene loaded. Subsequent attempts reached the city. The cause remains under investigation.
 - Frame rate depends on the scene, hardware and settings. The historical measurements describe specific builds. A short startup check cannot establish a stable city frame rate.
 - Save before closing the game and wait for the save operation to finish. A suspend timeout has been observed at shutdown. Force quit can discard unsaved changes.
 - Graphics providers and generation modes depend on the GPU and installed runtimes. Mods can affect stability. Start with the unmodified profile when diagnosing a problem.
